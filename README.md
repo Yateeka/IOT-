@@ -111,10 +111,4 @@ python -m pip install -r experiments/requirements.txt
 python experiments/run_ablation.py
 ```
 
-The experiment script requires the original files from `private-data/`, which are **included in the downloaded package but intentionally excluded from Git tracking**. See [`docs/DATA_ACCESS.md`](docs/DATA_ACCESS.md). An ordinary public GitHub clone has only the aggregate results and reproducibility code, not the handset recordings.
 
-## Final report and limitations
-
-The IEEE-style final write-up is in [`docs/PoseFL_Final_Report.pdf`](docs/PoseFL_Final_Report.pdf), with editable LaTeX at [`docs/PoseFL_Final_Report.tex`](docs/PoseFL_Final_Report.tex). The 100% measurements apply to the saved, team-collected windows and the recorded mild robustness conditions, not untested devices or professor-administered blind placements. No claim of an accuracy benefit from normalization is supported in this dataset.
-
-**For Demo Day:** have both phones and the server ready; be able to show model-weight updates without raw sensor windows; demonstrate independent Local A, Local B and Global predictions. The current app supports toggling Local/Global on a handset; three-model simultaneous recording for all blind placements should be dry-run and confirmed separately.
